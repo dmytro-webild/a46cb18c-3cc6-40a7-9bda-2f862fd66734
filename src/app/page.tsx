@@ -43,9 +43,9 @@ export default function LandingPage() {
       background={{ variant: "radial-gradient" }}
       buttons={[{ text: "Conhecer o Curso", href: "#about" }]}
       mediaItems={[
-        { imageSrc: "http://img.b2bpic.net/free-photo/abstract-glowing-digital-waveform_84443-86252.jpg", imageAlt: "Marketing Digital Abertura" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/realistic-phone-studio-social-media-concept_23-2151459581.jpg", imageAlt: "Conceitos" },
-        { imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-network-communications-background_1048-15564.jpg", imageAlt: "Estratégias" },
+        { videoSrc: "https://www.youtube.com/embed/dQw4w9WgXcQ", videoAriaLabel: "Marketing Digital Vídeo 1" },
+        { videoSrc: "https://www.youtube.com/embed/Jfrjeg2UukA", videoAriaLabel: "Marketing Digital Vídeo 2" },
+        { videoSrc: "https://www.youtube.com/embed/nCBASt507WA", videoAriaLabel: "Marketing Digital Vídeo 3" },
       ]}
     />
   </div>
@@ -55,7 +55,8 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Explicação: O Poder do Digital"
       description="Entenda como as ferramentas digitais funcionam, como criar autoridade e por que uma boa presença online é o divisor de águas entre o anonimato e o sucesso empresarial."
-      imageSrc="http://img.b2bpic.net/free-photo/employee-reviews-statistics-laptop-while-he-works-development-strategy-online-ai-developer-professional-analyst-looking-marketing-information-reports-unicorn-business-open-space_482257-65814.jpg"
+      videoSrc="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      videoAriaLabel="Explicação Marketing Digital"
     />
   </div>
 
@@ -67,9 +68,9 @@ export default function LandingPage() {
       title="Exemplos e Aplicações Práticas"
       description="Estudos de caso reais de campanhas que geraram autoridade e receita."
       features={[
-        { title: "Redes Sociais", description: "Transformando seguidores em fãs.", imageSrc: "http://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg" },
-        { title: "Tráfego Pago", description: "O segredo para anúncios que vendem.", imageSrc: "http://img.b2bpic.net/free-photo/luminescent-technology-application_23-2151876480.jpg" },
-        { title: "Funil de Vendas", description: "Como conduzir o cliente até o check-out.", imageSrc: "http://img.b2bpic.net/free-photo/3d-abstract-digital-connections-design-background_1048-16922.jpg" },
+        { title: "Redes Sociais", description: "Transformando seguidores em fãs.", videoSrc: "https://www.youtube.com/embed/Jfrjeg2UukA", videoAriaLabel: "Redes Sociais" },
+        { title: "Tráfego Pago", description: "O segredo para anúncios que vendem.", videoSrc: "https://www.youtube.com/embed/nCBASt507WA", videoAriaLabel: "Tráfego Pago" },
+        { title: "Funil de Vendas", description: "Como conduzir o cliente até o check-out.", videoSrc: "https://www.youtube.com/embed/dQw4w9WgXcQ", videoAriaLabel: "Funil de Vendas" },
       ]}
     />
   </div>
