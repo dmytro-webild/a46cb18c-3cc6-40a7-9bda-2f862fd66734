@@ -2,17 +2,12 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import BlogCardOne from '@/components/sections/blog/BlogCardOne';
 import ContactCenter from '@/components/sections/contact/ContactCenter';
-import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardSeven from '@/components/sections/feature/FeatureCardSeven';
 import FooterBaseReveal from '@/components/sections/footer/FooterBaseReveal';
 import HeroBillboardGallery from '@/components/sections/hero/HeroBillboardGallery';
 import MediaAbout from '@/components/sections/about/MediaAbout';
-import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
-import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
-import { DollarSign, TrendingUp, Users } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -32,10 +27,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleApple
       navItems={[
-        { name: "Abertura", id: "#hero" },
-        { name: "Explicação", id: "#about" },
-        { name: "Exemplos", id: "#features" },
-        { name: "Conclusão", id: "#contact" },
+        { name: "Abertura", id: "hero" },
+        { name: "Explicação", id: "about" },
+        { name: "Exemplos", id: "features" },
+        { name: "Conclusão", id: "contact" },
       ]}
       brandName="Curso de Marketing"
     />
@@ -45,6 +40,7 @@ export default function LandingPage() {
       <HeroBillboardGallery
       title="Domine o Marketing Digital"
       description="Aprenda o passo a passo completo, desde a base até as estratégias avançadas que transformam o seu negócio."
+      background={{ variant: "radial-gradient" }}
       buttons={[{ text: "Conhecer o Curso", href: "#about" }]}
       mediaItems={[
         { imageSrc: "http://img.b2bpic.net/free-photo/abstract-glowing-digital-waveform_84443-86252.jpg", imageAlt: "Marketing Digital Abertura" },
@@ -67,6 +63,7 @@ export default function LandingPage() {
       <FeatureCardSeven
       animationType="slide-up"
       textboxLayout="default"
+      useInvertedBackground={false}
       title="Exemplos e Aplicações Práticas"
       description="Estudos de caso reais de campanhas que geraram autoridade e receita."
       features={[
@@ -82,7 +79,8 @@ export default function LandingPage() {
       tag="Conclusão"
       title="Pronto para dar o próximo passo?"
       description="O seu sucesso no marketing digital começa com uma decisão. Matricule-se hoje e aplique estratégias que funcionam."
-      buttons={[{ text: "Inscrever-me Agora", href: "#" }]}
+      background={{ variant: "radial-gradient" }}
+      useInvertedBackground={false}
     />
   </div>
 
